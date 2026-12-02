@@ -1,0 +1,10 @@
+{
+  "best_cv_f1": 0.9548186449644653,
+  "best_parameters": {
+    "model__max_depth": 30,
+    "model__max_features": "sqrt",
+    "model__min_samples_leaf": 2,
+    "model__min_samples_split": 4,
+    "model__n_estimators": 224
+  }
+}

@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+data/ingested/*
+data/processed/*
+data/monitoring/*
+models/*.pkl
+mlruns/
+.dvc/cache/
+git init
+git add -A
+git status --short

@@ -1,0 +1,45 @@
+Shape: (129880, 24)
+
+Missing values:
+ID                                          0
+Gender                                      0
+Age                                         0
+Customer Type                               0
+Type of Travel                              0
+Class                                       0
+Flight Distance                             0
+Departure Delay                             0
+Arrival Delay                             393
+Departure and Arrival Time Convenience      0
+Ease of Online Booking                      0
+Check-in Service                            0
+Online Boarding                             0
+Gate Location                               0
+On-board Service                            0
+Seat Comfort                                0
+Leg Room Service                            0
+Cleanliness                                 0
+Food and Drink                              0
+In-flight Service                           0
+In-flight Wifi Service                      0
+In-flight Entertainment                     0
+Baggage Handling                            0
+Satisfaction                                0
+
+Duplicates: 0
+
+Target distribution:
+Satisfaction
+Neutral or Dissatisfied    73452
+Satisfied                  56428
+
+Numeric summary:
+                  ID            Age  Flight Distance  Departure Delay  Arrival Delay  Departure and Arrival Time Convenience  Ease of Online Booking  Check-in Service  Online Boarding  Gate Location  On-board Service   Seat Comfort  Leg Room Service    Cleanliness  Food and Drink  In-flight Service  In-flight Wifi Service  In-flight Entertainment  Baggage Handling
+count  129880.000000  129880.000000    129880.000000    129880.000000  129487.000000                           129880.000000           129880.000000     129880.000000    129880.000000  129880.000000     129880.000000  129880.000000     129880.000000  129880.000000   129880.000000      129880.000000           129880.000000            129880.000000     129880.000000
+mean    64940.500000      39.427957      1190.316392        14.713713      15.091129                                3.057599                2.756876          3.306267         3.252633       2.976925          3.383023       3.441361          3.350878       3.286326        3.204774           3.642193                2.728696                 3.358077          3.632114
+std     37493.270818      15.119360       997.452477        38.071126      38.465650                                1.526741                1.401740          1.266185         1.350719       1.278520          1.287099       1.319289          1.316252       1.313682        1.329933           1.176669                1.329340                 1.334049          1.180025
+min         1.000000       7.000000        31.000000         0.000000       0.000000                                0.000000                0.000000          0.000000         0.000000       0.000000          0.000000       0.000000          0.000000       0.000000        0.000000           0.000000                0.000000                 0.000000          1.000000
+25%     32470.750000      27.000000       414.000000         0.000000       0.000000                                2.000000                2.000000          3.000000         2.000000       2.000000          2.000000       2.000000          2.000000       2.000000        2.000000           3.000000                2.000000                 2.000000          3.000000
+50%     64940.500000      40.000000       844.000000         0.000000       0.000000                                3.000000                3.000000          3.000000         3.000000       3.000000          4.000000       4.000000          4.000000       3.000000        3.000000           4.000000                3.000000                 4.000000          4.000000
+75%     97410.250000      51.000000      1744.000000        12.000000      13.000000                                4.000000                4.000000          4.000000         4.000000       4.000000          4.000000       5.000000          4.000000       4.000000        4.000000           5.000000                4.000000                 4.000000          5.000000
+max    129880.000000      85.000000      4983.000000      1592.000000    1584.000000                                5.000000                5.000000          5.000000         5.000000       5.000000          5.000000       5.000000          5.000000       5.000000        5.000000           5.000000                5.000000                 5.000000          5.000000

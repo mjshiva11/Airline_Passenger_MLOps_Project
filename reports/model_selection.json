@@ -1,0 +1,5 @@
+{
+  "selected_model": "HistGradientBoosting",
+  "selection_metric": "3-fold cross-validation F1",
+  "selection_score": 0.9574669314665072
+}

@@ -1,0 +1,36 @@
+stages:
+  ingest:
+    cmd: python -m src.data_ingestion
+    deps:
+      - data/raw/airline_passenger_satisfaction.csv
+      - src/data_ingestion.py
+    outs:
+      - data/ingested/airline_passenger_satisfaction.csv
+  split:
+    cmd: python -m src.data_preprocessing
+    deps:
+      - data/ingested/airline_passenger_satisfaction.csv
+      - src/data_preprocessing.py
+    outs:
+      - data/processed/train.csv
+      - data/processed/test.csv
+  train:
+    cmd: python -m src.model_building
+    deps:
+      - data/processed/train.csv
+      - src/model_building.py
+      - src/feature_engineering.py
+    outs:
+      - models/model.pkl
+    metrics:
+      - reports/model_comparison.csv:
+          cache: false
+  evaluate:
+    cmd: python -m src.model_evaluation
+    deps:
+      - data/processed/test.csv
+      - models/model.pkl
+      - src/model_evaluation.py
+    metrics:
+      - reports/test_metrics.csv:
+          cache: false

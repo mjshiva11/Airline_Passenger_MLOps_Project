@@ -1,0 +1,5 @@
+random_state: 42
+test_size: 0.20
+target_column: Satisfaction
+positive_class: Satisfied
+cv_folds: 3
